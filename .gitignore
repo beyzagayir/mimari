@@ -1,0 +1,6 @@
+target/
+library.db
+*.class
+.idea/
+*.iml
+.vscode/
